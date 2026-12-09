@@ -10,7 +10,7 @@ description: |
   • Cross-pollination with adjacent repos and ecosystems
   • Seasonal opportunities (Hacktoberfest, conferences, trending events)
 
-  Built from: AFFiNE sustained from initial spike to 60K+ through compounding community growth. Client Project A: 8 months sustained coaching data.
+  Built from: AFFiNE sustained from initial spike to 33K during Iris's tenure through compounding community growth. Client Project A: 8 months sustained coaching data.
 
   Triggers: "GitHub star growth" | "sustained star growth" | "monthly star growth" | "star growth SOP" | "contributor system" | "ambassador program" | "open source community" | "community growth" | "developer community growth" | "star持续增长" | "Star增长" | "开源社区运营" | "贡献者体系"
 metadata:
@@ -21,7 +21,7 @@ metadata:
 
 # GitHub Star 持续增长实操手册
 
-> ⚠️ **Scope Differentiation**: `gingiris-opensource` = Launch burst (0→1K in 72h). **This skill** = Sustained monthly growth (1K→10K→60K+).
+> ⚠️ **Scope Differentiation**: `gingiris-opensource` = Launch burst (0→1K in 72h). **This skill** = Sustained monthly growth (1K→10K→33K).
 
 ## 📦 Install
 
@@ -150,7 +150,7 @@ npx skills add Gingiris-1031/gingiris-github-star-growth
 
 | 项目 | 成果 | 时间线 | 关键策略 |
 |:---|:---|:---|:---|
-| AFFiNE | 10K stars in 43 days, 60K+ total | 2023-2026 | Reddit(2000+ stars) + HN + KOL + Contributor体系 |
+| AFFiNE | 10K stars in 43 days, 33K during Iris's tenure, 80K+ today | 2023-2026 | Reddit(2000+ stars) + HN + KOL + Contributor体系 |
 | Client Project A | 0→10K stars | 8 个月 | 月度300 SOP + HN Agency + YouTube |
 
 ---
@@ -169,4 +169,4 @@ npx skills add Gingiris-1031/gingiris-github-star-growth
 - 🐦 Twitter: [@WeiYipei](https://twitter.com/WeiYipei) — Daily growth tactics
 - 💬 Consulting: [@Iris_carrot on Telegram](https://t.me/Iris_carrot)
 - 🛒 Premium Bundle (all 5 playbooks + templates): [Get on Gumroad ($249)](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)
-- 📚 40+ Free Playbooks: [gingiris.tools/skills](https://gingiris.tools/skills/)
+- 📚 40+ Free Playbooks: [tools.gingiris.com/skills](https://tools.gingiris.com/skills/)
