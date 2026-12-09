@@ -1,14 +1,22 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/github-star-growth/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-github-star-growth"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-github-star-growth` · Free tool: [GitHub star tracker](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-github-star-growth) · [Skill page](https://tools.gingiris.com/skills/github-star-growth/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-github-star-growth) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 <div align="center">
 
 # ⭐ GitHub Star Sustained Growth Playbook
 
-### Monthly 300+ star growth SOP — From 10K to 60K+ stars, battle-tested with AFFiNE & Client Project A
+### Monthly 300+ star growth SOP — From 10K to 33K+ stars, battle-tested with AFFiNE & Client Project A
 
 [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-github-star-growth?style=social)](https://github.com/Gingiris-1031/gingiris-github-star-growth/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Gingiris-1031/gingiris-github-star-growth?style=social)](https://github.com/Gingiris-1031/gingiris-github-star-growth/network/members)
 [![GitHub watchers](https://img.shields.io/github/watchers/Gingiris-1031/gingiris-github-star-growth?style=social)](https://github.com/Gingiris-1031/gingiris-github-star-growth/watchers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-gingiris.tools-blue)](https://gingiris.tools)
+[![Website](https://img.shields.io/badge/Website-tools.gingiris.com-blue)](https://tools.gingiris.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/gingiris-github-star-growth/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/gingiris-github-star-growth?color=blue)](https://github.com/Gingiris-1031/gingiris-github-star-growth/commits/main)
 
@@ -18,7 +26,7 @@
 
 ---
 
-> 📌 You are looking at a distribution mirror; the actively maintained source of this playbook sits in the monorepo at **[gingiris-skills/skills/gingiris-github-star-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-github-star-growth)**. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 You are looking at a distribution mirror; the actively maintained source of this playbook sits in the monorepo at **[gingiris-skills/skills/gingiris-github-star-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-github-star-growth)**. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -42,7 +50,7 @@ clawhub install gingiris-github-star-growth
 
 > 💡 **Need a 1-on-1 growth strategy session?** Book for $200 (Crypto/USDT and Wire Transfer accepted) — [Contact @Iris_carrot on Telegram](https://t.me/Iris_carrot)
 >
-> Or visit **[gingiris.tools](https://gingiris.tools)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
+> Or visit **[tools.gingiris.com](https://tools.gingiris.com)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
 
 ---
 
@@ -62,7 +70,7 @@ clawhub install gingiris-github-star-growth
 
 | Project | Stars Achieved | Timeline | Key Strategy |
 |:--------|:--------------|:---------|:-------------|
-| **AFFiNE** | 60,000+ | 2023–2026 | Reddit (2000+ stars), HN, KOL matrix, contributor system |
+| **AFFiNE** | 0 → 33K (80K+ today) | 2023–2026 | Reddit (2000+ stars), HN, KOL matrix, contributor system |
 | **AFFiNE** | 10,000 | 43 days | Launch burst + sustained cadence |
 | **Client Project A** | 10,000 | 8 months | Monthly 300 SOP + HN Agency + YouTube |
 
@@ -139,7 +147,7 @@ git clone https://github.com/Gingiris-1031/gingiris-github-star-growth.git
 
 **与 `gingiris-opensource` 的区别**：
 - `gingiris-opensource`：发布爆发（72h 冲 1000 Star）
-- **本手册**：持续月度增长（1K→10K→60K+）
+- **本手册**：持续月度增长（1K→10K→33K）
 
 **核心内容**：
 1. 内容节奏（周博客/视频、日社交媒体）
@@ -149,7 +157,7 @@ git clone https://github.com/Gingiris-1031/gingiris-github-star-growth.git
 5. Ambassador 计划（社区传播者激励）
 
 **实战数据**：
-- AFFiNE：10K stars in 43 days，当前 60K+
+- AFFiNE：10K stars in 43 days，现已 80K+
 - Client Project A：0→10K stars（8个月，月增 300 SOP）
 - Reddit 为 AFFiNE 累计贡献 2000+ stars
 
@@ -169,7 +177,7 @@ clawhub install gingiris-github-star-growth
 
 **`gingiris-opensource`との違い**：
 - `gingiris-opensource`：ローンチバースト（72時間で1,000 Star）
-- **このプレイブック**：持続的月次成長（1K→10K→60K+）
+- **このプレイブック**：持続的月次成長（1K→10K→33K）
 
 **コア内容**：
 1. コンテンツリズム（週次ブログ/動画、日次SNS）
@@ -179,7 +187,7 @@ clawhub install gingiris-github-star-growth
 5. Ambassadorプログラム（コミュニティ伝播者のインセンティブ）
 
 **実績データ**：
-- AFFiNE：43日で10K Star、現在60K+
+- AFFiNE：43日で10K Star、現在80K+
 - Client Project A：0→10K Star（8ヶ月、月300 SOP）
 
 ### インストール
@@ -198,7 +206,7 @@ clawhub install gingiris-github-star-growth
 
 **`gingiris-opensource`와의 차이점**:
 - `gingiris-opensource`: 런칭 버스트 (72시간 내 1,000 스타)
-- **이 플레이북**: 지속적 월간 성장 (1K→10K→60K+)
+- **이 플레이북**: 지속적 월간 성장 (1K→10K→33K)
 
 **핵심 내용**:
 1. 콘텐츠 리듬 (주간 블로그/영상, 일간 소셜미디어)
@@ -208,7 +216,7 @@ clawhub install gingiris-github-star-growth
 5. Ambassador 프로그램 (커뮤니티 전파자 인센티브)
 
 **실전 데이터**:
-- AFFiNE: 43일 만에 10K 스타, 현재 60K+
+- AFFiNE: 43일 만에 10K 스타, 현재 80K+
 - Client Project A: 0→10K 스타 (8개월, 월 300 SOP)
 
 ### 설치
@@ -222,7 +230,7 @@ clawhub install gingiris-github-star-growth
 ## FAQ
 
 ### Q1: How is this different from gingiris-opensource?
-**A:** `gingiris-opensource` is for **launch** — getting your first 1,000 stars in 72 hours. This playbook is for **sustained growth** — maintaining 300+ stars/month after launch, scaling to 10K, 50K, 60K+.
+**A:** `gingiris-opensource` is for **launch** — getting your first 1,000 stars in 72 hours. This playbook is for **sustained growth** — maintaining 300+ stars/month after launch, scaling to 10K, 33K and beyond.
 
 ### Q2: What's the minimum budget needed?
 **A:** You can start with $0 (pure organic: Reddit + Twitter + Dev.to). Adding $500-1000/month for HN Agency + YouTube ads significantly accelerates growth.
@@ -255,13 +263,13 @@ clawhub install gingiris-github-star-growth
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of AFFiNE, grew the project from 0 to 60K+ GitHub stars. Currently advising multiple AI startups on open source growth strategy.
+**Iris (生姜iris)** — Former cofounder & COO of AFFiNE, grew the project from 0 to 0→33K GitHub stars during Iris's tenure. Currently advising multiple AI startups on open source growth strategy.
 
 - 🐦 Twitter: [@WeiYipei](https://x.com/WeiYipei)
 - 💼 LinkedIn: [Yipei Wei](https://www.linkedin.com/in/yipei-wei-550825105/)
 - 💬 Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
 - 📱 即刻: 生姜iris
-- 🌐 Website: [gingiris.tools](https://gingiris.tools)
+- 🌐 Website: [tools.gingiris.com](https://tools.gingiris.com)
 
 ---
 
@@ -276,7 +284,7 @@ MIT License - Use and adapt for your own open source growth!
 - [gingiris-opensource](https://github.com/Gingiris-1031/gingiris-opensource) — Open Source Launch Playbook (72h burst)
 - [gingiris-seo-geo](https://github.com/Gingiris-1031/gingiris-seo-geo) — SEO & GEO Dual-Engine Playbook
 - [gingiris-b2b-growth](https://github.com/Gingiris-1031/gingiris-b2b-growth) — B2B SaaS Growth Playbook
-- [AFFiNE GitHub Stars: How We Grew from 0 to 60K](https://gingiris.tools/growth-tools/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
+- [AFFiNE GitHub Stars: How We Grew from 0 to 33K](https://tools.gingiris.com/growth-tools/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)
 
 ---
 
@@ -285,12 +293,12 @@ MIT License - Use and adapt for your own open source growth!
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "GitHub Star Sustained Growth Playbook",
-  "description": "Monthly 300+ star growth SOP for open source projects. Battle-tested framework that grew AFFiNE from 0 to 60K+ stars and Client Project A from 0 to 10K stars.",
+  "description": "Monthly 300+ star growth SOP for open source projects. Battle-tested framework that grew AFFiNE from 0 to 33K stars and Client Project A from 0 to 10K stars.",
   "author": {
     "@type": "Person",
     "name": "Iris Wei",
     "alternateName": "生姜iris",
-    "url": "https://gingiris.tools",
+    "url": "https://tools.gingiris.com",
     "jobTitle": "Open Source Growth Consultant",
     "sameAs": [
       "https://x.com/WeiYipei",
